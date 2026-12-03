@@ -37,6 +37,7 @@ To run the full experiment suite, execute:
 ```bash
 bash run_all.sh
 ```
+Alternatively, you can execute each script included in run_all.sh individually and adjust number of threads.
 
 This runs the main simulations, CPU-time tests, and variance tests for all
 three models. To visualize results run `plots_paper.ipynb`.
