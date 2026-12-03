@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tt-is-srn"
+version = "0.1.0"
+description = "Tensor-train importance sampling for rare events in stochastic reaction networks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "numba>=0.59",
+    "scipy>=1.10",
+    "torch>=2.2",
+    "tqdm>=4.66",
+    "ttpy @ git+https://github.com/oseledets/ttpy.git@0bd6622d9c425e6e98a2cd720c493e763225a4d6",
+]
+
+[project.optional-dependencies]
+plotting = [
+    "matplotlib>=3.4",
+    "seaborn>=0.13",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
